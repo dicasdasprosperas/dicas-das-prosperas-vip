@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dicas das Prósperas — Grupo VIP de ofertas no WhatsApp</title>
+<meta name="description" content="Entre no Grupo VIP no WhatsApp: eu comparo preços e mando só o que vale a pena em moda, beleza e casa. Entrar é grátis.">
+<meta name="theme-color" content="#FAF6EE">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Dicas das Prósperas — Grupo VIP de ofertas">
+<meta property="og:description" content="As melhores ofertas, direto no seu WhatsApp. Moda, beleza e casa. Entrar é grátis.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap">
+
+<style>
+:root {
+  /* ===== Paleta (troque aqui) ===== */
+  --rosa-cha: #E8B4B0;
+  --ameixa: #5B2A4A;
+  --terracota: #C0613F;
+  --terracota-botao: #A9482A; /* terracota mais escuro: texto branco com contraste AA (5,7:1) */
+  --marfim: #FAF6EE;
+  --texto-suave: #6A4560;     /* ameixa suavizada para textos pequenos (contraste AA no marfim) */
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  min-height: 100vh; min-height: 100dvh;
+  background: var(--marfim);
+  color: var(--ameixa);
+  font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.4;
+  display: flex; justify-content: center; align-items: flex-start;
+}
+.cartao {
+  width: 100%; max-width: 440px;
+  min-height: 100vh; min-height: 100dvh;
+  padding: 16px 20px 12px;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  gap: 12px;
+}
+.avatar {
+  width: 84px; height: 84px; border-radius: 50%;
+  object-fit: cover; background: var(--rosa-cha);
+  border: 3px solid var(--rosa-cha);
+  box-shadow: 0 4px 14px rgba(91, 42, 74, .18);
+}
+.nome { font-size: 1.05rem; font-weight: 800; letter-spacing: .01em; margin-top: -4px; }
+.faixa {
+  background: var(--ameixa); color: var(--marfim);
+  font-size: .82rem; font-weight: 700;
+  border-radius: 12px; padding: 8px 12px; width: 100%;
+}
+.faixa[hidden] { display: none; }
+h1 { font-size: 1.65rem; line-height: 1.15; font-weight: 800; }
+.sub { font-size: .98rem; max-width: 34ch; }
+.beneficios { list-style: none; padding: 0; width: 100%; display: grid; gap: 8px; text-align: left; }
+.beneficios li {
+  display: flex; align-items: center; gap: 12px;
+  background: #fff; border: 1px solid var(--rosa-cha);
+  border-radius: 12px; padding: 9px 12px;
+  font-size: .95rem; font-weight: 700;
+}
+.beneficios .ic {
+  flex: none; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--rosa-cha); display: grid; place-items: center;
+}
+.beneficios svg { width: 16px; height: 16px; stroke: var(--ameixa); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.botao {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; padding: 17px 16px;
+  background: var(--terracota-botao); color: #fff;
+  font: 800 1.25rem/1.1 inherit; text-decoration: none;
+  border-radius: 16px; border: 2px solid var(--terracota);
+  box-shadow: 0 6px 18px rgba(192, 97, 63, .45);
+  animation: pulso 2.2s ease-in-out infinite;
+  -webkit-tap-highlight-color: transparent;
+}
+.botao svg { width: 28px; height: 28px; fill: currentColor; flex: none; }
+.botao:focus-visible, .rodape a:focus-visible, .cookies button:focus-visible, .cookies a:focus-visible {
+  outline: 3px solid var(--ameixa); outline-offset: 3px;
+}
+@keyframes pulso {
+  0%, 100% { transform: scale(1); box-shadow: 0 6px 18px rgba(192, 97, 63, .45); }
+  50%      { transform: scale(1.035); box-shadow: 0 8px 26px rgba(192, 97, 63, .65); }
+}
+@media (prefers-reduced-motion: reduce) { .botao { animation: none; } }
+.aviso { font-size: .76rem; color: var(--texto-suave); max-width: 38ch; }
+.rodape { margin-top: auto; font-size: .82rem; display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; padding: 4px 0 2px; }
+.rodape a { color: var(--ameixa); font-weight: 700; padding: 6px 2px; }
+
+.cookies {
+  position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 10;
+  max-width: 424px; margin: 0 auto;
+  background: var(--ameixa); color: var(--marfim);
+  border-radius: 12px; padding: 10px 12px;
+  display: flex; align-items: center; gap: 10px;
+  font-size: .76rem; line-height: 1.3;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
+}
+.cookies[hidden] { display: none; }
+.cookies a { color: var(--marfim); font-weight: 700; }
+.cookies button {
+  flex: none; background: var(--rosa-cha); color: var(--ameixa);
+  border: 0; border-radius: 8px; padding: 8px 16px;
+  font: 800 .85rem inherit; cursor: pointer;
+}
+
+/* Telas baixas (celulares pequenos): compacta para o botão ficar visível sem rolar */
+@media (max-height: 700px) {
+  .cartao { gap: 9px; padding-top: 12px; }
+  .avatar { width: 68px; height: 68px; }
+  h1 { font-size: 1.45rem; }
+  .sub { font-size: .9rem; }
+  .beneficios { gap: 6px; }
+  .beneficios li { padding: 7px 12px; font-size: .9rem; }
+  .botao { padding: 15px 16px; font-size: 1.2rem; }
+}
+
+/* Computador: cartão centralizado */
+@media (min-width: 600px) {
+  body { align-items: center; background: var(--rosa-cha); padding: 24px 0; }
+  .cartao {
+    min-height: 0; background: var(--marfim);
+    border-radius: 24px; padding: 28px 28px 16px;
+    box-shadow: 0 12px 40px rgba(91, 42, 74, .25);
+    gap: 14px;
+  }
+  .avatar { width: 96px; height: 96px; }
+  h1 { font-size: 1.85rem; }
+  .cookies { bottom: 16px; }
+}
+</style>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO — edite só estas 3 linhas
+   ===================================================================== */
+
+// Link do convite do Grupo VIP do WhatsApp (ex.: "https://chat.whatsapp.com/XXXXXXXX").
+const LINK_GRUPO = "COLE_AQUI_O_LINK_DO_GRUPO";
+
+// ID do Pixel da Meta: só os números (ex.: "123456789012345").
+// Enquanto estiver o texto de exemplo, o Pixel NÃO é carregado.
+const PIXEL_ID = "COLE_AQUI_O_ID_DO_PIXEL";
+
+// Faixa do 12.12 da Shopee: true = aparece; false = some.
+const MOSTRAR_FAIXA_1212 = true;
+
+/* ===================================================================== */
+
+/* Código base do Pixel da Meta (carrega só se o ID for válido: apenas dígitos) */
+if (/^\d{6,20}$/.test(PIXEL_ID)) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', PIXEL_ID);
+  fbq('track', 'PageView');
+}
+</script>
+</head>
+
+<body>
+<main class="cartao">
+  <img class="avatar" src="assets/avatar.webp" width="96" height="96" alt="Avatar da Dicas das Prósperas" fetchpriority="high">
+  <p class="nome">Dicas das Prósperas</p>
+
+  <div class="faixa" id="faixa-1212" role="note">Especial 12.12 da Shopee: ofertas a partir de 12/12 à meia-noite (horário de Brasília)</div>
+
+  <h1>As melhores ofertas, direto no seu WhatsApp</h1>
+  <p class="sub">Eu comparo preços e mando no Grupo VIP só o que vale a pena em moda, beleza e casa.</p>
+
+  <ul class="beneficios">
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h6"/></svg></span>Preços comparados antes de postar</li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.4 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span>Achadinhos de moda, beleza e casa</li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Entrar é grátis e você sai quando quiser</li>
+  </ul>
+
+  <a class="botao" id="botao-grupo" href="#" role="button">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>Entrar no Grupo VIP</span>
+  </a>
+
+  <p class="aviso">Alguns links são de afiliado: posso ganhar uma comissão, sem custo extra para você.</p>
+
+  <footer class="rodape">
+    <a href="https://www.instagram.com/dicas.dasprosperas" target="_blank" rel="noopener">Instagram @dicas.dasprosperas</a>
+    <a href="privacidade.html">Política de Privacidade</a>
+  </footer>
+</main>
+
+<div class="cookies" id="aviso-cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Usamos cookies e o Pixel da Meta para medir nossos anúncios. <a href="privacidade.html">Política de Privacidade</a></p>
+  <button type="button" id="cookies-ok">Ok</button>
+</div>
+
+<script>
+(function () {
+  // Faixa do 12.12
+  if (!MOSTRAR_FAIXA_1212) document.getElementById('faixa-1212').hidden = true;
+
+  // Aviso de cookies (lembra o "Ok" no navegador)
+  var aviso = document.getElementById('aviso-cookies');
+  var ok = false;
+  try { ok = localStorage.getItem('cookies-ok') === '1'; } catch (e) {}
+  if (!ok) aviso.hidden = false;
+  document.getElementById('cookies-ok').addEventListener('click', function () {
+    aviso.hidden = true;
+    try { localStorage.setItem('cookies-ok', '1'); } catch (e) {}
+  });
+
+  // Botão: registra o Lead, espera ~400 ms e redireciona para o grupo
+  var linkOk = /^https?:\/\//i.test(LINK_GRUPO);
+  var botao = document.getElementById('botao-grupo');
+  if (linkOk) botao.href = LINK_GRUPO;
+  var indo = false;
+
+  botao.addEventListener('click', function (ev) {
+    ev.preventDefault();
+    if (indo) return;
+    try {
+      if (typeof window.fbq === 'function') {
+        window.fbq('track', 'Lead', { content_name: 'Grupo VIP WhatsApp' });
+      }
+    } catch (e) { /* pixel bloqueado: segue para o grupo mesmo assim */ }
+    if (!linkOk) { console.info('Defina LINK_GRUPO em index.html para o botão redirecionar.'); return; }
+    indo = true;
+    setTimeout(function () { window.location.href = LINK_GRUPO; }, 400);
+  });
+})();
+</script>
+</body>
+</html>
