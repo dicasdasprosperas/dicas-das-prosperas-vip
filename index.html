@@ -153,8 +153,8 @@ const LINK_GRUPO = "https://chat.whatsapp.com/J6TgMJ5KrQM3qmdkk6rua6?s=cl&p=a&ia
 // Enquanto estiver o texto de exemplo, o Pixel NÃO é carregado.
 const PIXEL_ID = "1941139683963300";
 
-// Faixa do 12.12 da Shopee: true = aparece; false = some.
-const MOSTRAR_FAIXA_1212 = true;
+// Faixa de campanha (hoje: Natal): true = aparece; false = some.
+const MOSTRAR_FAIXA = true;
 
 /* ===================================================================== */
 
@@ -173,10 +173,10 @@ if (/^\d{6,20}$/.test(PIXEL_ID)) {
 
 <body>
 <main class="cartao">
-  <img class="avatar" src="assets/avatar.webp" width="96" height="96" alt="Avatar da Dicas das Prósperas" fetchpriority="high">
+  <img class="avatar" src="assets/avatar.webp" width="96" height="96" alt="Pri Próspera, personagem da Dicas das Prósperas" fetchpriority="high">
   <p class="nome">Dicas das Prósperas</p>
 
-  <div class="faixa" id="faixa-1212" role="note">Especial 12.12 da Shopee: ofertas a partir de 12/12 à meia-noite (horário de Brasília)</div>
+  <div class="faixa" id="faixa-campanha" role="note">🎄 Especial de Natal: achadinhos com preço comparado para presentear</div>
 
   <h1>As melhores ofertas, direto no seu WhatsApp</h1>
   <p class="sub">Eu comparo preços e mando no Grupo VIP só o que vale a pena em moda, beleza e casa.</p>
@@ -207,8 +207,8 @@ if (/^\d{6,20}$/.test(PIXEL_ID)) {
 
 <script>
 (function () {
-  // Faixa do 12.12
-  if (!MOSTRAR_FAIXA_1212) document.getElementById('faixa-1212').hidden = true;
+  // Faixa de campanha
+  if (!MOSTRAR_FAIXA) document.getElementById('faixa-campanha').hidden = true;
 
   // Aviso de cookies (lembra o "Ok" no navegador)
   var aviso = document.getElementById('aviso-cookies');
